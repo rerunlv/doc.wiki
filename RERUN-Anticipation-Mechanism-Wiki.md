@@ -1,1 +1,0 @@
-RERUN Anticipation Mechanism Wiki
