@@ -1,4 +1,4 @@
-# Building Riscv
+# Building RISCV‐GNU-Toolchain
 
 Pre-requisites
 
