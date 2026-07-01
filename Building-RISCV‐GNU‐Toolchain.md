@@ -1,5 +1,3 @@
-# Building RISCV‐GNU-Toolchain
-
 Pre-requisites
 
 ```
