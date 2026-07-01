@@ -18,11 +18,5 @@ git submodule update --init --recursive
 
 ./configure --prefix=/opt/riscv
 
-sudo make -j$(nproc)  # if /opt needs permissions to write into, use: sudo make linux
-```
-
-Before building with riscv-gnu-toolchain, run this 
-```
-# Add following line to .bashrc file
-export PATH=/opt/riscv/bin:$PATH
+sudo make -j$(nproc)
 ```
