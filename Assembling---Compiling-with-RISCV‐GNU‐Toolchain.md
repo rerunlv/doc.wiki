@@ -5,7 +5,7 @@ export PATH=/opt/riscv/bin:$PATH
 
 ```
 
-Assembling assembly source file
+Assembling from source assembly file
 
 ```
 riscv64-unknown-elf-gcc -o output_file_name input_file.s -static -nostartfiles
