@@ -8,6 +8,8 @@ sudo apt-get install autoconf automake autotools-dev curl python3 python3-pip py
 
 Clone and make toolchain
 ```
+sudo echo something 
+
 git clone https://github.com/rerunlv/riscv-gnu-toolchain.git
 
 cd riscv-gnu-toolchain
