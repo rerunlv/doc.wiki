@@ -2,7 +2,6 @@ Before building with riscv-gnu-toolchain, export path must be set to riscv. The 
 
 ```
 export PATH=/opt/riscv/bin:$PATH
-
 ```
 
 Assembling from source assembly file
