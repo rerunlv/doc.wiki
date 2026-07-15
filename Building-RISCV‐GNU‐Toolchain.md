@@ -27,7 +27,7 @@ Rebuilding binutils-gdb specifically
 ```
 cd riscv-gnu-toolchain
 
-rm -f stamps/build-binutils-newlib
+sudo rm -f stamps/build-binutils-newlib
 
-make -j$(nproc) stamps/build-binutils-newlib
+sudo make -j$(nproc) stamps/build-binutils-newlib
 ```
