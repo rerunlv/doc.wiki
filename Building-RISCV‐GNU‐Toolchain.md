@@ -25,9 +25,17 @@ sudo make -j$(nproc)
 
 Rebuilding binutils-gdb specifically
 ```
-cd riscv-gnu-toolchain
 
 sudo rm -f stamps/build-binutils-newlib
 
 sudo make -j$(nproc) stamps/build-binutils-newlib
+```
+
+
+switching to `ant` branch from `master`
+``` 
+
+cd binutils-gdb
+
+git switch ant
 ```
