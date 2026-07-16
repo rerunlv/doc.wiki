@@ -1,12 +1,18 @@
-Pre-requisites
+### Pre-requisites
 
+Ubuntu
 ```
 sudo apt update
 sudo apt upgrade -y
 sudo apt-get install autoconf automake autotools-dev curl python3 python3-pip python3-tomli libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev ninja-build git cmake libglib2.0-dev libslirp-dev libncurses-dev -y
 ```
 
-Clone and make toolchain
+Arch
+```
+sudo pacman -Syu curl python3 libmpc mpfr gmp base-devel texinfo gperf patchutils bc zlib expat libslirp ncurses ninja cmake
+```
+
+### Clone and make toolchain
 ```
 sudo echo something 
 
@@ -23,7 +29,7 @@ git submodule update --init --recursive
 sudo make -j$(nproc)
 ```
 
-Rebuilding binutils-gdb specifically
+### Rebuilding binutils-gdb specifically
 ```
 
 sudo rm -f stamps/build-binutils-newlib
@@ -32,7 +38,7 @@ sudo make -j$(nproc) stamps/build-binutils-newlib
 ```
 
 
-switching to `ant` branch from `master`
+### switching to `ant` branch from `master`
 ``` 
 
 cd binutils-gdb
