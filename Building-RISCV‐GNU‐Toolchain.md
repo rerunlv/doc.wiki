@@ -1,3 +1,7 @@
+### Notice
+
+Building this requires ~10GB available memory. Ubuntu with 4GB raises error. Ubuntu with 16GB works as intended.
+
 ### Pre-requisites
 
 Ubuntu
